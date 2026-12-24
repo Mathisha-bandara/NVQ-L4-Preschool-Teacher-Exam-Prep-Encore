@@ -1,0 +1,39 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+
+# Kotlin generated files
+.kotlin/
+
+# Build outputs
+**/build/
+
+# Compiled application files
+*.apk
+*.aab
+*.dex
+*.class
+
+# Private signing files
+*.jks
+*.keystore
+keystore.properties
+
+# Temporary operating system files
+Thumbs.db
+
+# Original study PDFs - do not publish
+app/src/main/assets/pdfs/*.pdf
